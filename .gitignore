@@ -1,0 +1,23 @@
+# Build output
+dist/
+node_modules/
+.astro/
+
+# Local logs
+*.log
+
+# Legacy static site (superseded by Astro)
+legacy/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

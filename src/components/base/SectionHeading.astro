@@ -1,0 +1,74 @@
+---
+interface Props {
+    index: string;
+    title: string;
+    lead?: string;
+}
+
+const { index, title, lead } = Astro.props;
+---
+
+<div class="section-heading" data-reveal>
+    <div class="section-heading-kicker mono">
+        <span class="section-heading-index">({index})</span>
+        <span>{title}</span>
+    </div>
+    <div class="section-heading-row">
+        <h2>{title}</h2>
+        {lead && <p class="section-heading-lead">{lead}</p>}
+    </div>
+    <div class="section-heading-rule" aria-hidden="true"></div>
+</div>
+
+<style>
+    .section-heading {
+        margin-bottom: clamp(40px, 6vw, 64px);
+    }
+
+    .section-heading-kicker {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 0.72rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--color-accent);
+        margin-bottom: 14px;
+    }
+
+    .section-heading-index {
+        color: var(--color-text-muted);
+    }
+
+    .section-heading-row {
+        display: grid;
+        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+        gap: 24px;
+        align-items: end;
+    }
+
+    .section-heading h2 {
+        font-size: clamp(1.9rem, 4.2vw, 3rem);
+        font-weight: 700;
+    }
+
+    .section-heading-lead {
+        color: var(--color-text-muted);
+        font-size: 1rem;
+        line-height: 1.55;
+        max-width: 42ch;
+    }
+
+    .section-heading-rule {
+        height: 1px;
+        background: linear-gradient(90deg, var(--color-border), transparent);
+        margin-top: clamp(20px, 3vw, 28px);
+    }
+
+    @media (max-width: 760px) {
+        .section-heading-row {
+            grid-template-columns: 1fr;
+            gap: 8px;
+        }
+    }
+</style>

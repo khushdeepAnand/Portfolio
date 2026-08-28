@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/base/Header.astro';
+import Hero from '../components/sections/Hero.astro';
+import About from '../components/sections/About.astro';
+import Skills from '../components/sections/Skills.astro';
+import Projects from '../components/sections/Projects.astro';
+import Education from '../components/sections/Education.astro';
+import Strengths from '../components/sections/Strengths.astro';
+import Certifications from '../components/sections/Certifications.astro';
+import Leadership from '../components/sections/Leadership.astro';
+import Contact from '../components/sections/Contact.astro';
+import Footer from '../components/sections/Footer.astro';
+---
+
+<BaseLayout
+    title="Khushdeep Anand | Aspiring Software Developer — Portfolio"
+    description="Portfolio of Khushdeep Anand — MCA student and aspiring software developer with practical experience building AI-powered and full-stack applications in Python, SQL and Streamlit."
+>
+    <Header />
+
+    <main id="main">
+        <Hero />
+        <About />
+        <Skills />
+        <Projects />
+        <Education />
+        <Strengths />
+        <Certifications />
+        <Leadership />
+        <Contact />
+    </main>
+
+    <Footer />
+</BaseLayout>

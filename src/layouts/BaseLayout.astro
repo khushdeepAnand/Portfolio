@@ -1,0 +1,80 @@
+---
+import { ViewTransitions } from 'astro:transitions';
+import { SITE } from '../data/site';
+import '../styles/global.css';
+
+interface Props {
+    title?: string;
+    description?: string;
+}
+
+const { title = `${SITE.name} | ${SITE.role}`, description = SITE.description } = Astro.props;
+
+const url = new URL(Astro.url.pathname, SITE.url).toString();
+const ogImage = new URL(SITE.ogImage, SITE.url).toString();
+
+const personStructuredData = {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: SITE.name,
+    jobTitle: SITE.role,
+    description: SITE.headline,
+    email: `mailto:${SITE.email}`,
+    telephone: `tel:${SITE.phone.replace(/\s/g, '')}`,
+    address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Ludhiana',
+        addressRegion: 'Punjab',
+        addressCountry: 'IN',
+    },
+    sameAs: ['https://github.com/khushdeepAnand', 'https://linkedin.com/in/khushdeep-anand'],
+    url: SITE.url,
+};
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="generator" content={Astro.generator} />
+    <meta name="description" content={description} />
+    <link rel="canonical" href={url} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:site_name" content={SITE.name} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title}</title>
+
+    <script is:inline>
+        document.documentElement.classList.add('js');
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+        rel="stylesheet"
+    />
+
+    <script type="application/ld+json" set:html={JSON.stringify(personStructuredData)} />
+    <ViewTransitions />
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <slot />
+    <script>
+        import '../scripts/reveal.ts';
+    </script>
+</body>
+</html>

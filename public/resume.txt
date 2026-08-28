@@ -1,0 +1,87 @@
+KHUSHDEEP ANAND
+Aspiring Software Developer
+khushdeepanand@gmail.com · +91-7696540290 · Ludhiana, Punjab, India
+linkedin.com/in/khushdeep-anand · github.com/khushdeepAnand · stockpilot-ai.streamlit.app
+
+------------------------------------------------------------------
+PROFILE
+------------------------------------------------------------------
+MCA student with a strong foundation in Python, SQL, and web development.
+Passionate about software development, problem solving, and building
+real-world applications. Experienced in developing academic projects,
+collaborating in team environments, and using AI-assisted tools to improve
+productivity. Currently expanding expertise in Git, GitHub, JavaScript, and
+modern software development practices while seeking internship and
+entry-level software engineering opportunities.
+
+------------------------------------------------------------------
+EDUCATION
+------------------------------------------------------------------
+Master of Computer Applications          Guru Nanak Dev Engineering College, Ludhiana
+                                         2025 – 2027 · Ongoing
+
+Bachelor of Computer Applications        Noida International University
+                                         2022 – 2025 · GPA 71%
+
+Senior Secondary — Commerce with Maths   GGPS, Bokaro
+                                         2022 · 81%
+
+Secondary                                 CFC Public School, Ludhiana
+                                         2020 · 70%
+
+------------------------------------------------------------------
+SKILLS
+------------------------------------------------------------------
+Programming:          Python, SQL
+Web:                  HTML5, CSS3, JavaScript*
+Tools:                Git, GitHub, VS Code, Excel
+Data Science & ML:    Scikit-learn, Pandas, NumPy, Streamlit, Plotly
+Concepts:             OOP, File Handling, DSA Basics, REST APIs
+
+------------------------------------------------------------------
+PROJECTS
+------------------------------------------------------------------
+StockPilot AI — AI-Powered Stock Market Analysis & Prediction Platform
+Python · Scikit-learn · Streamlit · Plotly · Live: stockpilot-ai.streamlit.app
+  - Developed an AI-powered stock analysis platform with an interactive
+    Streamlit interface.
+  - Implemented machine learning models for stock price forecasting and
+    performance comparison.
+  - Built dashboards with technical indicators, historical trends, and
+    visual analytics.
+  - Integrated secure Google OAuth authentication and a responsive UI.
+
+Student Management System
+Python · File Handling · github.com/khushdeepAnand
+  - Developed a console-based application to manage student records with
+    features for adding, updating, searching, viewing, and deleting entries.
+  - Implemented file handling for persistent data storage and applied core
+    Python concepts including functions, loops, conditionals, and dictionaries.
+
+------------------------------------------------------------------
+CORE STRENGTHS
+------------------------------------------------------------------
+- Problem Solving:      Breaks down complex requirements into practical, working solutions.
+- Quick Learning:       Picks up new tools and technologies fast, applies them right away.
+- Team Collaboration:   Works effectively with others toward shared project goals.
+- Creative Thinking:    Brings fresh, creative approaches to technical challenges.
+- AI-Assisted Workflows:Uses AI tools to speed up development and boost productivity.
+
+------------------------------------------------------------------
+CERTIFICATIONS
+------------------------------------------------------------------
+- Deloitte Data Analytics Job Simulation — Forage
+- Google AI Professional Certificate — Google / Coursera
+  (7-course program on applying AI across research, writing, data analysis, and app building)
+- Programming Fundamentals using Python — Part 1
+
+------------------------------------------------------------------
+LEADERSHIP & EXTRACURRICULAR
+------------------------------------------------------------------
+- Head of Cultural Club (School) — managed events and coordinated student activities.
+- Led the Dance and Music Group (College) — organized and performed at multiple
+  college and inter-university events.
+- Active vocalist and instrumentalist (guitar, piano); competed in inter-college
+  competitions, demonstrating teamwork, creativity, and leadership.
+- Competed in multiple sports (badminton, basketball, athletics), earning several
+  competition wins.

@@ -1,0 +1,84 @@
+---
+import SectionHeading from '../base/SectionHeading.astro';
+import { STRENGTHS } from '../../data/content';
+---
+
+<section id="strengths" class="section strengths">
+    <div class="container">
+        <SectionHeading index="05" title="Core strengths" lead="What I bring to a team beyond the code" />
+
+        <ol class="strengths-list">
+            {
+                STRENGTHS.map((strength, i) => (
+                    <li
+                        class="strength"
+                        data-reveal
+                        style={{ '--reveal-delay': `${i * 60}ms` }}
+                    >
+                        <span class="strength-index mono">0{i + 1}</span>
+                        <div class="strength-body">
+                            <h3 class="strength-title">{strength.title}</h3>
+                            <p class="strength-desc">{strength.description}</p>
+                        </div>
+                    </li>
+                ))
+            }
+        </ol>
+    </div>
+</section>
+
+<style>
+    .strengths {
+        background: var(--color-bg);
+        border-top: 1px solid var(--color-border);
+    }
+
+    .strengths-list {
+        list-style: none;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2px;
+        background: var(--color-border);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-card);
+        overflow: hidden;
+    }
+
+    .strength {
+        display: flex;
+        gap: 22px;
+        padding: 30px 30px;
+        background: var(--color-surface);
+        transition: background 0.25s ease;
+    }
+
+    .strength:hover {
+        background: var(--color-card);
+    }
+
+    .strength-index {
+        font-size: 0.78rem;
+        color: var(--color-primary);
+        padding-top: 5px;
+    }
+
+    .strength-title {
+        font-size: 1.15rem;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        margin-bottom: 6px;
+    }
+
+    .strength-desc {
+        color: var(--color-text-muted);
+        font-size: 0.92rem;
+        line-height: 1.6;
+        max-width: 42ch;
+    }
+
+    @media (max-width: 760px) {
+        .strengths-list {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>

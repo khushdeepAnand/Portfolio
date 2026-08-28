@@ -1,0 +1,391 @@
+---
+import SectionHeading from '../base/SectionHeading.astro';
+import { PROJECTS } from '../../data/projects';
+import StockPilotPreview from '../visuals/StockPilotPreview.astro';
+import StudentMgmtPreview from '../visuals/StudentMgmtPreview.astro';
+
+const featured = PROJECTS.find((p) => p.featured)!;
+const secondary = PROJECTS.find((p) => !p.featured)!;
+---
+
+<section id="projects" class="section projects">
+    <div class="container">
+        <SectionHeading
+            index="03"
+            title="Selected work"
+            lead="Two projects that show how I think, build and ship"
+        />
+
+        <!-- Featured case study -->
+        <article class="featured-project" data-reveal>
+            <div class="featured-head">
+                <span class="featured-flag mono">{featured.eyebrow}</span>
+            </div>
+
+            <div class="featured-grid">
+                <div class="featured-media">
+                    <a href={featured.links[0].url} target="_blank" rel="noopener noreferrer" class="featured-media-link" aria-label={`Open ${featured.title} live demo`}>
+                        <div class="featured-media-frame">
+                            <StockPilotPreview />
+                        </div>
+                    </a>
+                </div>
+
+                <div class="featured-body">
+                    <h3 class="featured-title">{featured.title}</h3>
+                    <p class="featured-tagline">{featured.tagline}</p>
+
+                    <div class="featured-block">
+                        <h4 class="mono featured-label">The problem</h4>
+                        <p class="featured-text">{featured.problem}</p>
+                    </div>
+                    <div class="featured-block">
+                        <h4 class="mono featured-label">The solution</h4>
+                        <p class="featured-text">{featured.solution}</p>
+                    </div>
+                    <div class="featured-block">
+                        <h4 class="mono featured-label">My contributions</h4>
+                        <ul class="featured-list">
+                            {featured.contributions.map((item) => (
+                                <li key={item}>{item}</li>
+                            ))}
+                        </ul>
+                    </div>
+
+                    <div class="featured-tech">
+                        {featured.technologies.map((tech) => (
+                            <span class="chip" key={tech}>{tech}</span>
+                        ))}
+                    </div>
+
+                    <div class="featured-actions">
+                        {
+                            featured.links.map((link) => (
+                                <a href={link.url} target="_blank" rel="noopener noreferrer" class={`${link.label === 'Live demo' ? 'btn btn-primary btn-sm' : 'btn btn-outline btn-sm'}`}>
+                                    {link.label}
+                                    <span data-icon aria-hidden="true" data-arrow>↗</span>
+                                </a>
+                            ))
+                        }
+                    </div>
+                </div>
+            </div>
+
+            <div class="featured-metrics" aria-label="Project highlights">
+                {
+                    featured.metrics.map((metric) => (
+                        <div class="metric" key={metric.label}>
+                            <span class="metric-value">{metric.value}</span>
+                            <span class="metric-label">{metric.label}</span>
+                        </div>
+                    ))
+                }
+            </div>
+        </article>
+
+        <!-- Secondary project -->
+        <article class="secondary-project" data-reveal>
+            <div class="secondary-head">
+                <span class="secondary-num mono">{secondary.eyebrow}</span>
+            </div>
+            <a href={secondary.links[0].url} target="_blank" rel="noopener noreferrer" class="secondary-media" aria-label={`Open ${secondary.title} on GitHub`}>
+                <div class="secondary-media-frame">
+                    <StudentMgmtPreview />
+                </div>
+            </a>
+            <div class="secondary-body">
+                <h3 class="secondary-title">{secondary.title}</h3>
+                <p class="secondary-tagline">{secondary.tagline}</p>
+                <p class="secondary-text">{secondary.description}</p>
+                <div class="secondary-tech">
+                    {secondary.technologies.map((tech) => (
+                        <span class="chip" key={tech}>{tech}</span>
+                    ))}
+                </div>
+                <div class="secondary-actions">
+                    {
+                        secondary.links.map((link) => (
+                            <a href={link.url} target="_blank" rel="noopener noreferrer" class="link-arrow">
+                                {link.label}
+                                <span data-arrow aria-hidden="true">↗</span>
+                            </a>
+                        ))
+                    }
+                </div>
+            </div>
+        </article>
+    </div>
+</section>
+
+<style>
+    .projects {
+        background: var(--color-bg);
+        border-top: 1px solid var(--color-border);
+    }
+
+    /* Shared chip (inherits visual consistency) */
+    .chip {
+        font-family: var(--font-mono);
+        font-size: 0.72rem;
+        padding: 5px 12px;
+        border: 1px solid var(--color-border);
+        border-radius: 100px;
+        color: var(--color-text);
+        background: var(--color-surface);
+        transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+    }
+
+    .chip:hover {
+        border-color: var(--color-accent);
+        color: var(--color-accent);
+    }
+
+    /* ---------- Featured ---------- */
+    .featured-project {
+        border: 1px solid var(--color-border);
+        border-radius: 22px;
+        background: var(--color-card);
+        overflow: hidden;
+        box-shadow: var(--shadow-card);
+        margin-bottom: clamp(56px, 8vw, 96px);
+    }
+
+    .featured-head {
+        padding: 22px 26px 0;
+    }
+
+    .featured-flag {
+        display: inline-block;
+        font-size: 0.72rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--color-accent);
+        border: 1px solid rgba(230, 183, 117, 0.4);
+        padding: 6px 14px;
+        border-radius: 100px;
+    }
+
+    .featured-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: clamp(28px, 4vw, 52px);
+        padding: 24px 26px 0;
+        align-items: start;
+    }
+
+    .featured-media {
+        position: sticky;
+        top: 96px;
+    }
+
+    .featured-media-link,
+    .secondary-media {
+        display: block;
+    }
+
+    .featured-media-frame {
+        border: 1px solid var(--color-border);
+        border-radius: 14px;
+        overflow: hidden;
+        transition: transform 0.4s var(--ease), border-color 0.3s ease, box-shadow 0.4s var(--ease);
+    }
+
+    .featured-media-link:hover .featured-media-frame {
+        border-color: var(--color-primary);
+        box-shadow: var(--shadow-raise);
+    }
+
+    .featured-body {
+        padding-bottom: 28px;
+    }
+
+    .featured-title {
+        font-size: clamp(1.9rem, 3.6vw, 2.8rem);
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        color: var(--color-primary);
+        margin-bottom: 6px;
+    }
+
+    .featured-tagline {
+        font-size: 1.05rem;
+        color: var(--color-text);
+        margin-bottom: 26px;
+    }
+
+    .featured-block {
+        margin-bottom: 22px;
+    }
+
+    .featured-label {
+        font-size: 0.72rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--color-accent);
+        margin-bottom: 8px;
+    }
+
+    .featured-text {
+        color: var(--color-text-muted);
+        font-size: 0.95rem;
+        line-height: 1.7;
+        max-width: 58ch;
+    }
+
+    .featured-list {
+        list-style: none;
+        display: grid;
+        gap: 8px;
+        padding-left: 2px;
+    }
+
+    .featured-list li {
+        position: relative;
+        color: var(--color-text-muted);
+        font-size: 0.95rem;
+        line-height: 1.55;
+        padding-left: 26px;
+        max-width: 58ch;
+    }
+
+    .featured-list li::before {
+        content: '▹';
+        position: absolute;
+        left: 0;
+        color: var(--color-primary);
+    }
+
+    .featured-tech {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 26px 0 28px;
+    }
+
+    .featured-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .featured-metrics {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        border-top: 1px solid var(--color-border);
+        background: var(--color-surface);
+    }
+
+    .metric {
+        padding: 22px 26px;
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .metric + .metric {
+        border-left: 1px solid var(--color-border);
+    }
+
+    .metric-value {
+        font-family: var(--font-display);
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--color-text);
+    }
+
+    .metric-label {
+        font-size: 0.8rem;
+        color: var(--color-text-muted);
+    }
+
+    /* ---------- Secondary ---------- */
+    .secondary-project {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+        gap: clamp(28px, 5vw, 64px);
+        align-items: start;
+    }
+
+    .secondary-num {
+        font-size: 0.72rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--color-text-muted);
+    }
+
+    .secondary-media-frame {
+        border: 1px solid var(--color-border);
+        border-radius: 16px;
+        overflow: hidden;
+        transition: transform 0.35s var(--ease), border-color 0.25s ease;
+    }
+
+    .secondary-media:hover .secondary-media-frame {
+        transform: translateY(-4px);
+        border-color: var(--color-accent);
+    }
+
+    .secondary-title {
+        font-size: clamp(1.6rem, 3vw, 2.2rem);
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--color-text);
+        margin-bottom: 6px;
+    }
+
+    .secondary-tagline {
+        color: var(--color-accent);
+        font-size: 0.95rem;
+        margin-bottom: 16px;
+    }
+
+    .secondary-text {
+        color: var(--color-text-muted);
+        font-size: 0.95rem;
+        line-height: 1.7;
+        max-width: 58ch;
+        margin-bottom: 20px;
+    }
+
+    .secondary-tech {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 24px;
+    }
+
+    .preview-svg {
+        width: 100%;
+        height: auto;
+    }
+
+    @media (max-width: 900px) {
+        .featured-grid,
+        .secondary-project {
+            grid-template-columns: 1fr;
+        }
+
+        .featured-media {
+            position: static;
+        }
+
+        .featured-metrics {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    @media (max-width: 560px) {
+        .metric {
+            padding: 16px 14px;
+        }
+
+        .featured-metrics {
+            grid-template-columns: 1fr;
+        }
+
+        .metric + .metric {
+            border-left: none;
+            border-top: 1px solid var(--color-border);
+        }
+    }
+</style>

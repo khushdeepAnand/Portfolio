@@ -1,0 +1,116 @@
+---
+import SectionHeading from '../base/SectionHeading.astro';
+import { CERTIFICATIONS } from '../../data/content';
+---
+
+<section id="certifications" class="section certifications">
+    <div class="container">
+        <SectionHeading index="06" title="Certifications" lead="Credentialed learning beyond the classroom" />
+
+        <ul class="cert-grid">
+            {
+                CERTIFICATIONS.map((cert, i) => (
+                    <li
+                        class="cert-card"
+                        data-reveal
+                        style={{ '--reveal-delay': `${i * 80}ms` }}
+                    >
+                        <div class="cert-top">
+                            <span class="cert-badge" aria-hidden="true">✓</span>
+                            <span class="cert-year mono">{cert.year}</span>
+                        </div>
+                        <h3 class="cert-title">{cert.title}</h3>
+                        <p class="cert-issuer mono">{cert.issuer}</p>
+                        {cert.detail && <p class="cert-detail">{cert.detail}</p>}
+                    </li>
+                ))
+            }
+        </ul>
+    </div>
+</section>
+
+<style>
+    .certifications {
+        background: var(--color-surface);
+        border-top: 1px solid var(--color-border);
+    }
+
+    .cert-grid {
+        list-style: none;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .cert-card {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        background: var(--color-card);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-card);
+        padding: 26px;
+        min-height: 180px;
+        transition: border-color 0.25s ease, transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+    }
+
+    .cert-card:hover {
+        border-color: var(--color-primary);
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-raise);
+    }
+
+    .cert-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 6px;
+    }
+
+    .cert-badge {
+        display: grid;
+        place-items: center;
+        width: 32px;
+        height: 32px;
+        border-radius: 9px;
+        background: rgba(230, 183, 117, 0.14);
+        color: var(--color-accent);
+        font-weight: 700;
+    }
+
+    .cert-year {
+        font-size: 0.74rem;
+        color: var(--color-text-muted);
+    }
+
+    .cert-title {
+        font-size: 1.08rem;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        line-height: 1.3;
+    }
+
+    .cert-issuer {
+        font-size: 0.76rem;
+        letter-spacing: 0.06em;
+        color: var(--color-primary);
+    }
+
+    .cert-detail {
+        font-size: 0.88rem;
+        color: var(--color-text-muted);
+        line-height: 1.6;
+    }
+
+    @media (max-width: 860px) {
+        .cert-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 560px) {
+        .cert-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>

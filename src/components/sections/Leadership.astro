@@ -1,0 +1,83 @@
+---
+import SectionHeading from '../base/SectionHeading.astro';
+import { LEADERSHIP } from '../../data/content';
+---
+
+<section id="leadership" class="section leadership">
+    <div class="container">
+        <SectionHeading index="07" title="Beyond code" lead="Leadership, music and sport — and what they taught me" />
+
+        <ul class="leadership-grid">
+            {
+                LEADERSHIP.map((item, i) => (
+                    <li
+                        class="leadership-item"
+                        data-reveal
+                        style={{ '--reveal-delay': `${i * 80}ms` }}
+                    >
+                        <span class="leadership-org mono">{item.org}</span>
+                        <h3 class="leadership-title">{item.title}</h3>
+                        <p class="leadership-desc">{item.description}</p>
+                    </li>
+                ))
+            }
+        </ul>
+    </div>
+</section>
+
+<style>
+    .leadership {
+        background: var(--color-bg);
+        border-top: 1px solid var(--color-border);
+    }
+
+    .leadership-grid {
+        list-style: none;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2px;
+        background: var(--color-border);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-card);
+        overflow: hidden;
+    }
+
+    .leadership-item {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        padding: 28px 30px;
+        background: var(--color-surface);
+        transition: background 0.25s ease;
+    }
+
+    .leadership-item:hover {
+        background: var(--color-card);
+    }
+
+    .leadership-org {
+        font-size: 0.7rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--color-accent);
+    }
+
+    .leadership-title {
+        font-size: 1.15rem;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+    }
+
+    .leadership-desc {
+        color: var(--color-text-muted);
+        font-size: 0.92rem;
+        line-height: 1.6;
+        max-width: 44ch;
+    }
+
+    @media (max-width: 760px) {
+        .leadership-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
