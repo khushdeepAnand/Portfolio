@@ -1,5 +1,5 @@
 KHUSHDEEP ANAND
-Aspiring Software Developer
+Software Developer · Python · SQL · AI/ML
 khushdeepanand@gmail.com · +91-7696540290 · Ludhiana, Punjab, India
 linkedin.com/in/khushdeep-anand · github.com/khushdeepAnand · stockpilot-ai.streamlit.app
 
@@ -13,6 +13,43 @@ collaborating in team environments, and using AI-assisted tools to improve
 productivity. Currently expanding expertise in Git, GitHub, JavaScript, and
 modern software development practices while seeking internship and
 entry-level software engineering opportunities.
+
+------------------------------------------------------------------
+SKILLS
+------------------------------------------------------------------
+Programming:          Python, SQL
+Data Science & ML:    Scikit-learn, Pandas, NumPy, Streamlit, Plotly
+Web:                  HTML5, CSS3, JavaScript (learning)
+Tools:                Git, GitHub, VS Code, Excel
+Concepts:             OOP, File Handling, DSA Basics, REST APIs
+
+------------------------------------------------------------------
+PROJECTS
+------------------------------------------------------------------
+StockPilot AI — AI-Powered Stock Market Analysis & Forecasting Platform
+Python · Streamlit · Scikit-learn · SQLite · Live: stockpilot-ai.streamlit.app
+  - Built a full-stack investment research platform in Streamlit spanning
+    market analysis, ML forecasting, portfolio tracking, and watchlists,
+    backed by 79 automated tests.
+  - Designed a forecasting pipeline benchmarking 3 ML models (Linear
+    Regression, Decision Tree, Random Forest) against a naive baseline using
+    expanding-window walk-forward validation to avoid lookahead bias, ranked
+    by RMSE, MAE, MAPE, R², and directional accuracy.
+  - Computed 11 technical indicators (SMA, EMA, RSI, MACD, Bollinger Bands,
+    ATR, ROC, OBV, Stochastic Oscillator, returns, volatility) across NSE,
+    BSE, NASDAQ, NYSE, indices, commodities, ETFs, and crypto.
+  - Implemented secure authentication (bcrypt/scrypt + Google OAuth via
+    Authlib) and portfolio analytics with P&L tracking, allocation breakdown,
+    and CSV/PDF export.
+
+------------------------------------------------------------------
+CORE STRENGTHS
+------------------------------------------------------------------
+- Problem Solving:        Breaks down complex requirements into working solutions.
+- Quick Learning:         Picks up new tools fast and applies them right away.
+- Team Collaboration:     Works effectively toward shared project goals.
+- Creative Thinking:      Brings fresh approaches to technical challenges.
+- AI-Assisted Workflows:  Uses AI tools to speed up development.
 
 ------------------------------------------------------------------
 EDUCATION
@@ -30,50 +67,28 @@ Secondary                                 CFC Public School, Ludhiana
                                          2020 · 70%
 
 ------------------------------------------------------------------
-SKILLS
+RELEVANT COURSEWORK
 ------------------------------------------------------------------
-Programming:          Python, SQL
-Web:                  HTML5, CSS3, JavaScript*
-Tools:                Git, GitHub, VS Code, Excel
-Data Science & ML:    Scikit-learn, Pandas, NumPy, Streamlit, Plotly
-Concepts:             OOP, File Handling, DSA Basics, REST APIs
-
-------------------------------------------------------------------
-PROJECTS
-------------------------------------------------------------------
-StockPilot AI — AI-Powered Stock Market Analysis & Prediction Platform
-Python · Scikit-learn · Streamlit · Plotly · Live: stockpilot-ai.streamlit.app
-  - Developed an AI-powered stock analysis platform with an interactive
-    Streamlit interface.
-  - Implemented machine learning models for stock price forecasting and
-    performance comparison.
-  - Built dashboards with technical indicators, historical trends, and
-    visual analytics.
-  - Integrated secure Google OAuth authentication and a responsive UI.
-
-Student Management System
-Python · File Handling · github.com/khushdeepAnand
-  - Developed a console-based application to manage student records with
-    features for adding, updating, searching, viewing, and deleting entries.
-  - Implemented file handling for persistent data storage and applied core
-    Python concepts including functions, loops, conditionals, and dictionaries.
-
-------------------------------------------------------------------
-CORE STRENGTHS
-------------------------------------------------------------------
-- Problem Solving:      Breaks down complex requirements into practical, working solutions.
-- Quick Learning:       Picks up new tools and technologies fast, applies them right away.
-- Team Collaboration:   Works effectively with others toward shared project goals.
-- Creative Thinking:    Brings fresh, creative approaches to technical challenges.
-- AI-Assisted Workflows:Uses AI tools to speed up development and boost productivity.
+Data Structures · DBMS · Operating Systems · OOP · Computer Networks
+Machine Learning · Artificial Intelligence · Data Warehousing & Mining
+Cyber Laws & E-Commerce
 
 ------------------------------------------------------------------
 CERTIFICATIONS
 ------------------------------------------------------------------
+- 6-Week Industrial Training in Data Analytics with ML/AI — Numitech
+  Solutions, Ludhiana (ISO 9001:2015 Certified · Jun–Jul 2026) — Excellent
+  Performance. College-facilitated, hands-on training in data analysis, ML,
+  and AI workflows.
 - Deloitte Data Analytics Job Simulation — Forage
 - Google AI Professional Certificate — Google / Coursera
   (7-course program on applying AI across research, writing, data analysis, and app building)
 - Programming Fundamentals using Python — Part 1
+
+------------------------------------------------------------------
+LANGUAGES
+------------------------------------------------------------------
+English (Advanced) · Hindi (Advanced) · Punjabi (Advanced)
 
 ------------------------------------------------------------------
 LEADERSHIP & EXTRACURRICULAR

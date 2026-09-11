@@ -1,9 +1,9 @@
 export const SITE = {
   name: 'Khushdeep Anand',
-  role: 'Aspiring Software Developer',
+  role: 'Software Developer',
   headline: 'MCA student building practical AI and data applications.',
   description:
-    'Portfolio of Khushdeep Anand — MCA student and aspiring software developer with practical experience building AI-powered and full-stack applications.',
+    'Portfolio of Khushdeep Anand — MCA student and software developer with practical experience building AI-powered and full-stack applications.',
   url: 'https://khushdeep-anand.vercel.app',
   ogImage: '/og.svg',
   email: 'khushdeepanand@gmail.com',

@@ -38,7 +38,7 @@ export const STATS = [
   { value: 4, suffix: '+', label: 'Years of learning & building' },
   { value: 2, suffix: '', label: 'Major projects shipped' },
   { value: 3, suffix: '', label: 'Languages spoken' },
-  { value: 3, suffix: '', label: 'Professional certifications' },
+  { value: 4, suffix: '', label: 'Professional certifications' },
 ] as const;
 
 export const STRENGTHS = [
@@ -65,6 +65,13 @@ export const STRENGTHS = [
 ] as const;
 
 export const CERTIFICATIONS = [
+  {
+    title: 'Industrial Training in Data Analytics with ML/AI',
+    issuer: 'Numitech Solutions · 6-week program',
+    year: '2026',
+    detail:
+      'ISO 9001:2015 certified, college-facilitated training in data analysis, ML and AI workflows — graded Excellent Performance.',
+  },
   {
     title: 'Deloitte Data Analytics Job Simulation',
     issuer: 'Forage',
