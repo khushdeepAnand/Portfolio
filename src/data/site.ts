@@ -1,9 +1,9 @@
 export const SITE = {
   name: 'Khushdeep Anand',
-  role: 'Software Developer',
-  headline: 'MCA student building practical AI and data applications.',
+  role: 'Data Analyst · AI/LLM Engineer',
+  headline: 'MCA student building practical AI-powered data applications and LLM solutions.',
   description:
-    'Portfolio of Khushdeep Anand — MCA student and software developer with practical experience building AI-powered and full-stack applications.',
+    'Portfolio of Khushdeep Anand — MCA student specializing in Data Analysis, AI/LLM engineering, and software development. Building real-world data applications, ML models, and LLM-powered solutions.',
   url: 'https://khushdeep-anand.vercel.app',
   ogImage: '/og.svg',
   email: 'khushdeepanand@gmail.com',

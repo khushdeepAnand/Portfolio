@@ -1,20 +1,20 @@
 KHUSHDEEP ANAND
-SOFTWARE DEVELOPER · PYTHON · SQL · AI/ML
+DATA ANALYST · AI/LLM ENGINEER · SOFTWARE DEVELOPER
 
 +91-7696540290  |  khushdeepanand@gmail.com  |  Ludhiana, Punjab, India
 linkedin.com/in/khushdeep-anand  |  github.com/khushdeepAnand  |  stockpilot-ai.streamlit.app
 
 PROFILE
 
-MCA student with a strong foundation in Python, SQL, and web development. Passionate about software development, problem solving, and building real-world applications. Experienced in developing academic projects, collaborating in team environments, and using AI-assisted tools to improve productivity. Currently expanding expertise in Git, GitHub, JavaScript, and modern software development practices while seeking internship and entry-level software engineering opportunities.
+MCA student with a strong foundation in Python, SQL, and data analysis. Specializing in Data Analysis, AI/LLM Engineering, and Software Development. Experienced in building AI-powered data applications, ML forecasting models, LLM/RAG solutions, and full-stack applications. Seeking internship and entry-level opportunities in Data Analysis, AI/ML, and Software Engineering.
 
 SKILLS
 
-Programming:          Python · SQL
-Data Science & ML:    Scikit-learn · Pandas · NumPy · Streamlit · Plotly
-Web:                  HTML5 · CSS3 · JavaScript (learning)
-Tools:                Git · GitHub · VS Code · Excel
-Concepts:             OOP · File Handling · DSA Basics · REST APIs
+Data Analysis & Visualization:  Pandas · NumPy · Plotly · Streamlit · SQL · Excel
+AI/ML & LLM:                   Scikit-learn · LLM Fine-tuning · Prompt Engineering · RAG · LangChain
+Programming:                   Python · SQL · JavaScript
+Software Engineering:          Git · GitHub · VS Code · REST APIs · OOP · DSA Basics
+Web Development:               HTML5 · CSS3 · JavaScript · Streamlit
 
 PROJECTS
 
