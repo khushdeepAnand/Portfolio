@@ -25,4 +25,4 @@ export const SOCIALS = [
   { label: 'LinkedIn', url: 'https://linkedin.com/in/khushdeep-anand', handle: 'khushdeep-anand' },
 ];
 
-export const STACK_TICKER = ['Python', 'SQL', 'JavaScript', 'Streamlit', 'Scikit-learn', 'Plotly', 'Pandas', 'NumPy', 'Git', 'GitHub', 'HTML & CSS', 'REST APIs'] as const;
+export const STACK_TICKER = ['Python', 'SQL', 'JavaScript', 'Streamlit', 'Scikit-learn', 'PyTorch', 'Plotly', 'Pandas', 'NumPy', 'Git', 'GitHub', 'REST APIs'] as const;

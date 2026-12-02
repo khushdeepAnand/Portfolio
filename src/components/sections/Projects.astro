@@ -2,10 +2,17 @@
 import SectionHeading from '../base/SectionHeading.astro';
 import { PROJECTS } from '../../data/projects';
 import StockPilotPreview from '../visuals/StockPilotPreview.astro';
+import LunarPreview from '../visuals/LunarPreview.astro';
 import StudentMgmtPreview from '../visuals/StudentMgmtPreview.astro';
 
 const featured = PROJECTS.find((p) => p.featured)!;
-const secondary = PROJECTS.find((p) => !p.featured)!;
+const secondary = PROJECTS.filter((p) => !p.featured);
+
+const PREVIEWS: Record<string, any> = {
+    'stockpilot-ai': StockPilotPreview,
+    'lunar-ai': LunarPreview,
+    'student-management-system': StudentMgmtPreview,
+};
 ---
 
 <section id="projects" class="section projects">
@@ -13,7 +20,7 @@ const secondary = PROJECTS.find((p) => !p.featured)!;
         <SectionHeading
             index="03"
             title="Selected work"
-            lead="Two projects that show how I think, build and ship"
+            lead="Three projects that show how I think, build and ship"
         />
 
         <!-- Featured case study -->
@@ -83,37 +90,42 @@ const secondary = PROJECTS.find((p) => !p.featured)!;
             </div>
         </article>
 
-        <!-- Secondary project -->
-        <article class="secondary-project" data-reveal>
-            <div class="secondary-head">
-                <span class="secondary-num mono">{secondary.eyebrow}</span>
-            </div>
-            <a href={secondary.links[0].url} target="_blank" rel="noopener noreferrer" class="secondary-media" aria-label={`Open ${secondary.title} on GitHub`}>
-                <div class="secondary-media-frame">
-                    <StudentMgmtPreview />
-                </div>
-            </a>
-            <div class="secondary-body">
-                <h3 class="secondary-title">{secondary.title}</h3>
-                <p class="secondary-tagline">{secondary.tagline}</p>
-                <p class="secondary-text">{secondary.description}</p>
-                <div class="secondary-tech">
-                    {secondary.technologies.map((tech) => (
-                        <span class="chip" key={tech}>{tech}</span>
-                    ))}
-                </div>
-                <div class="secondary-actions">
-                    {
-                        secondary.links.map((link) => (
-                            <a href={link.url} target="_blank" rel="noopener noreferrer" class="link-arrow">
-                                {link.label}
-                                <span data-arrow aria-hidden="true">↗</span>
-                            </a>
-                        ))
-                    }
-                </div>
-            </div>
-        </article>
+        <!-- Secondary projects -->
+        {
+            secondary.map((project) => {
+                const Preview = PREVIEWS[project.slug] ?? StudentMgmtPreview;
+                return (
+                    <article class="secondary-project" data-reveal>
+                        <div class="secondary-head">
+                            <span class="secondary-num mono">{project.eyebrow}</span>
+                        </div>
+                        <a href={project.links[0].url} target="_blank" rel="noopener noreferrer" class="secondary-media" aria-label={`Open ${project.title} on GitHub`}>
+                            <div class="secondary-media-frame">
+                                <Preview />
+                            </div>
+                        </a>
+                        <div class="secondary-body">
+                            <h3 class="secondary-title">{project.title}</h3>
+                            <p class="secondary-tagline">{project.tagline}</p>
+                            <p class="secondary-text">{project.description}</p>
+                            <div class="secondary-tech">
+                                {project.technologies.map((tech) => (
+                                    <span class="chip" key={tech}>{tech}</span>
+                                ))}
+                            </div>
+                            <div class="secondary-actions">
+                                {project.links.map((link) => (
+                                    <a href={link.url} target="_blank" rel="noopener noreferrer" class="link-arrow">
+                                        {link.label}
+                                        <span data-arrow aria-hidden="true">↗</span>
+                                    </a>
+                                ))}
+                            </div>
+                        </div>
+                    </article>
+                );
+            })
+        }
     </div>
 </section>
 
@@ -311,6 +323,12 @@ const secondary = PROJECTS.find((p) => !p.featured)!;
         letter-spacing: 0.12em;
         text-transform: uppercase;
         color: var(--color-text-muted);
+    }
+
+    .secondary-project + .secondary-project {
+        margin-top: clamp(48px, 6vw, 72px);
+        padding-top: clamp(48px, 6vw, 72px);
+        border-top: 1px solid var(--color-border);
     }
 
     .secondary-media-frame {

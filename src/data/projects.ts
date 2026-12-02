@@ -54,6 +54,34 @@ export const PROJECTS: Project[] = [
     featured: true,
   },
   {
+    slug: 'lunar-ai',
+    title: 'Lunar AI',
+    eyebrow: 'Project · 2026',
+    tagline: 'Deep Q-Network agent that learns to land a spacecraft',
+    description:
+      'A reinforcement-learning agent trained from reward signals alone in Gymnasium’s LunarLander-v3 physics simulation, paired with a Streamlit mission-control dashboard for live simulation, training runs and experiment comparison.',
+    problem:
+      'Landing a rocket is a control problem with discrete actions and expensive failure. There is no labelled dataset of correct thruster commands, and hand-writing a controller means solving the dynamics analytically.',
+    solution:
+      'A DQN built in PyTorch that learns a landing policy from a scalar reward, plus an analytics dashboard that charts real training logs, compares experiments and inspects saved checkpoints — reporting measured results and limitations rather than cherry-picked outcomes.',
+    contributions: [
+      'Built a Deep Q-Network in PyTorch that learns to land a spacecraft from reward signals alone in Gymnasium’s LunarLander-v3, with a Streamlit/Plotly dashboard for live simulation, training and experiment comparison',
+      'Kept terminated and truncated strictly separate so the 1000-step time limit never teaches the agent that the world ends, computing Bellman targets from a frozen target network over a preallocated experience-replay buffer',
+      'Found that a simple legs-down success check counted crashes as landings (7 of 30 random-policy episodes) and defined a stricter safe-landing metric in its place',
+      'Evaluated the best saved checkpoint on 100 held-out episodes: 80% safe landings (0 crashes, 4 timeouts, 16 off-pad) and mean return 252.9, versus −182.6 for random play over 30 episodes — single training seed, with the reward-shaping comparison reported as inconclusive',
+    ],
+    technologies: ['Python', 'PyTorch', 'Gymnasium', 'Reinforcement Learning', 'Streamlit', 'Plotly'],
+    links: [
+      { label: 'View code', url: 'https://github.com/khushdeepAnand/Lunar-Lander-Ai' },
+    ],
+    metrics: [
+      { value: '80%', label: 'Safe landings' },
+      { value: '100', label: 'Held-out episodes' },
+      { value: '252.9', label: 'Mean return (vs −182.6 random)' },
+    ],
+    featured: false,
+  },
+  {
     slug: 'student-management-system',
     title: 'Student Management System',
     eyebrow: 'Project · 2024',

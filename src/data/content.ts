@@ -36,7 +36,7 @@ export const EDUCATION: EducationItem[] = [
 
 export const STATS = [
   { value: 4, suffix: '+', label: 'Years of learning & building' },
-  { value: 2, suffix: '', label: 'Major projects shipped' },
+  { value: 3, suffix: '', label: 'Major projects shipped' },
   { value: 3, suffix: '', label: 'Languages spoken' },
   { value: 4, suffix: '', label: 'Professional certifications' },
 ] as const;

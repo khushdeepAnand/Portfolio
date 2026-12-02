@@ -1,75 +1,89 @@
 KHUSHDEEP ANAND
-DATA ANALYST · AI/LLM ENGINEER · SOFTWARE DEVELOPER
+Data Analytics · AI & Machine Learning · Model Evaluation
+Ludhiana, Punjab, India · +91-7696540290 · khushdeepanand@gmail.com
+linkedin.com/in/khushdeep-anand · github.com/khushdeepAnand · portfolio-khushdeep-anand.vercel.app
 
-+91-7696540290  |  khushdeepanand@gmail.com  |  Ludhiana, Punjab, India
-linkedin.com/in/khushdeep-anand  |  github.com/khushdeepAnand  |  stockpilot-ai.streamlit.app
+------------------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------------------
+MCA student (Guru Nanak Dev Engineering College, 2025–2027) with hands-on
+Python, SQL and data-analysis skills. Built two end-to-end projects — a
+stock-forecasting platform and a reinforcement-learning agent — in which
+results were tested against baselines and limitations were reported openly.
+Seeking a data analytics or AI/ML internship.
 
-PROFILE
-
-MCA student with a strong foundation in Python, SQL, and data analysis. Specializing in Data Analysis, AI/LLM Engineering, and Software Development. Experienced in building AI-powered data applications, ML forecasting models, LLM/RAG solutions, and full-stack applications. Seeking internship and entry-level opportunities in Data Analysis, AI/ML, and Software Engineering.
-
-SKILLS
-
-Data Analysis & Visualization:  Pandas · NumPy · Plotly · Streamlit · SQL · Excel
-AI/ML & LLM:                   Scikit-learn · LLM Fine-tuning · Prompt Engineering · RAG · LangChain
-Programming:                   Python · SQL · JavaScript
-Software Engineering:          Git · GitHub · VS Code · REST APIs · OOP · DSA Basics
-Web Development:               HTML5 · CSS3 · JavaScript · Streamlit
-
-PROJECTS
-
-StockPilot AI — AI-Powered Stock Market Analysis & Forecasting Platform
-Python · Streamlit · Scikit-learn · SQLite · Live: stockpilot-ai.streamlit.app
-
-- Built a full-stack investment research platform in Streamlit spanning market analysis, ML forecasting, portfolio tracking, and watchlists, backed by 79 automated tests.
-- Designed a forecasting pipeline benchmarking 3 ML models (Linear Regression, Decision Tree, Random Forest) against a naive baseline using expanding-window walk-forward validation to avoid lookahead bias, ranked by RMSE, MAE, MAPE, R², and directional accuracy.
-- Computed 11 technical indicators (SMA, EMA, RSI, MACD, Bollinger Bands, ATR, ROC, OBV, Stochastic Oscillator, returns, volatility) across NSE, BSE, NASDAQ, NYSE, indices, commodities, ETFs, and crypto.
-- Implemented secure authentication (bcrypt/scrypt + Google OAuth via Authlib) and portfolio analytics with P&L tracking, allocation breakdown, and CSV/PDF export.
-
-CORE STRENGTHS
-
-Problem Solving    — Breaks down complex requirements into working solutions.
-Quick Learning     — Picks up new tools fast and applies them right away.
-Team Collaboration — Works effectively toward shared project goals.
-Creative Thinking  — Brings fresh approaches to technical challenges.
-AI-Assisted Workflows — Uses AI tools to speed up development.
-
+------------------------------------------------------------------
 EDUCATION
+------------------------------------------------------------------
+Master of Computer Applications          Guru Nanak Dev Engineering College, Ludhiana
+                                         2025 – 2027 · Ongoing
 
-Master of Computer Applications
-Guru Nanak Dev Engineering College, Ludhiana
-2025 – 2027 · Ongoing
+Bachelor of Computer Applications        Noida International University
+                                         2022 – 2025 · 71%
 
-Bachelor of Computer Applications
-Noida International University
-2022 – 2025 · GPA 71%
+Senior Secondary (Commerce with Maths)   GGPS, Bokaro
+                                         2022 · 81%
 
-Senior Secondary — Commerce with Maths
-GGPS, Bokaro
-2022 · 81%
+Secondary                                CFC Public School, Ludhiana
+                                         2020 · 70%
 
-Secondary
-CFC Public School, Ludhiana
-2020 · 70%
+Relevant coursework: Data Structures · DBMS · Machine Learning ·
+Artificial Intelligence · Data Warehousing and Mining
 
-RELEVANT COURSEWORK
+------------------------------------------------------------------
+TECHNICAL SKILLS
+------------------------------------------------------------------
+Data & Programming:            Python (Pandas, NumPy) · SQL (SQLite) · data
+                               cleaning · EDA · statistical analysis
+Analytics & Machine Learning:  scikit-learn · PyTorch · model evaluation ·
+                               reinforcement learning (DQN)
+Visualisation & Reporting:     Plotly · Matplotlib · Streamlit · Excel
+Tools & Languages:             Git · GitHub · pytest
+Spoken languages:              English · Hindi · Punjabi
 
-Data Structures · DBMS · Operating Systems · OOP · Computer Networks · Machine Learning · Artificial Intelligence · Data Warehousing & Mining · Cyber Laws & E-Commerce
+------------------------------------------------------------------
+PROJECTS
+------------------------------------------------------------------
+StockPilot AI — Stock Market Analysis & Forecasting Platform
+Python · Streamlit · scikit-learn · SQLite · Live: stockpilot-ai.streamlit.app
+  - Designed and deployed a Streamlit stock-analysis platform combining
+    market analysis, ML forecasting, portfolio P&L tracking, watchlists and
+    user authentication, supported by 79 automated tests.
+  - Engineered 11 technical indicators (SMA, EMA, RSI, MACD, Bollinger
+    Bands, ATR and more) and visualised them across Indian and US stocks,
+    indices, ETFs, commodities and crypto to support data-driven decisions.
+  - Benchmarked 3 forecasting models (Linear Regression, Decision Tree,
+    Random Forest) against a naive baseline using expanding-window
+    walk-forward validation to avoid lookahead bias, ranked by RMSE, MAE,
+    MAPE, R-squared and directional accuracy.
 
-CERTIFICATIONS
+LUNAR AI — Reinforcement Learning Agent with Analytics Dashboard
+Python · PyTorch · Gymnasium · Streamlit · Plotly
+GitHub: github.com/khushdeepAnand/Lunar-Lander-Ai
+  - Built a Deep Q-Network in PyTorch that learns to land a spacecraft in a
+    physics simulation (Gymnasium LunarLander-v3) from reward signals alone,
+    with a Streamlit/Plotly dashboard for live simulation, training and
+    experiment comparison.
+  - Found that a simple legs-down success check counted crashes as landings
+    (7 of 30 random-policy episodes) and defined a stricter safe-landing
+    metric.
+  - Evaluated the best saved checkpoint on 100 held-out episodes: 80% safe
+    landings (0 crashes, 4 timeouts, 16 off-pad) and mean return 252.9,
+    versus -182.6 for random play over 30 episodes. Single training seed; a
+    reward-shaping comparison was inconclusive and reported as such.
 
-- 6-Week Industrial Training in Data Analytics with ML/AI — Numitech Solutions, Ludhiana (ISO 9001:2015 Certified · Jun–Jul 2026) — Excellent Performance. College-facilitated, hands-on training in data analysis, ML, and AI workflows.
-- Deloitte Data Analytics Job Simulation — Forage
-- Google AI Professional Certificate — Google / Coursera, 7-course program on applying AI across research, writing, data analysis, and app building
-- Programming Fundamentals using Python — Part 1
+------------------------------------------------------------------
+TRAINING & CERTIFICATIONS
+------------------------------------------------------------------
+- Deloitte Data Analytics Job Simulation — Forage (2024)
+- 6-Week Industrial Training, Data Analytics with ML/AI — Numitech
+  Solutions, Ludhiana (Jun – Jul 2026)
+- Google AI Professional Certificate — Google / Coursera (2024)
+- Programming Fundamentals using Python (Part 1) — Coursera (2023)
 
-LANGUAGES
-
-English (Advanced) · Hindi (Advanced) · Punjabi (Advanced)
-
-LEADERSHIP & EXTRACURRICULAR
-
-- Head of Cultural Club (School) — managed events and coordinated student activities.
-- Led the Dance and Music Group (College) — organized and performed at multiple college and inter-university events.
-- Active vocalist and instrumentalist (guitar, piano); competed in inter-college competitions, demonstrating teamwork, creativity, and leadership.
-- Competed in multiple sports (badminton, basketball, athletics), earning several competition wins.
+------------------------------------------------------------------
+LEADERSHIP & ACTIVITIES
+------------------------------------------------------------------
+- Head of Cultural Club (school): planned and ran school events.
+- Leader, Dance & Music Group (college): organised and led group performances.
+- Competed in inter-college music and sports competitions.

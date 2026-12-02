@@ -1,0 +1,93 @@
+<svg class="preview-svg" viewBox="0 0 640 400" role="img" aria-label="Abstract mission-control dashboard preview of the Lunar AI reinforcement-learning agent">
+    <rect width="640" height="400" fill="#1c1b1a" rx="12" />
+
+    <rect x="0" y="0" width="640" height="46" fill="#131313" />
+    <g>
+        <circle cx="22" cy="23" r="5" fill="#c97b6d" />
+        <circle cx="40" cy="23" r="5" fill="#d9c36b" />
+        <circle cx="58" cy="23" r="5" fill="#9caf88" />
+    </g>
+    <text x="78" y="28" fill="#a8a29a" font-family="monospace" font-size="12">lunar-ai · mission control</text>
+    <rect x="486" y="14" width="70" height="18" rx="5" fill="#242221" />
+    <text x="496" y="27" fill="#e6b775" font-family="monospace" font-size="10">DQN · v3</text>
+    <rect x="566" y="14" width="58" height="18" rx="5" fill="none" stroke="#33312c" />
+
+    <!-- Sidebar -->
+    <rect x="16" y="60" width="132" height="214" rx="10" fill="#242221" stroke="#33312c" />
+    <rect x="28" y="76" width="108" height="26" rx="6" fill="#d9a05b" opacity="0.18" stroke="#d9a05b" stroke-opacity="0.5" />
+    <text x="38" y="93" fill="#e6b775" font-family="monospace" font-size="10">Mission overview</text>
+    <text x="38" y="128" fill="#a8a29a" font-family="monospace" font-size="10">Live simulation</text>
+    <text x="38" y="158" fill="#a8a29a" font-family="monospace" font-size="10">Training lab</text>
+    <text x="38" y="188" fill="#a8a29a" font-family="monospace" font-size="10">Analytics</text>
+    <text x="38" y="218" fill="#a8a29a" font-family="monospace" font-size="10">Checkpoints</text>
+    <rect x="28" y="240" width="108" height="20" rx="5" fill="#1c1b1a" stroke="#33312c" />
+    <text x="38" y="254" fill="#8a837a" font-family="monospace" font-size="9">seed 40400</text>
+
+    <!-- Trajectory panel -->
+    <rect x="160" y="60" width="300" height="214" rx="10" fill="#242221" stroke="#33312c" />
+    <text x="176" y="82" fill="#a8a29a" font-family="monospace" font-size="10">landing trajectory</text>
+    <g stroke="#33312c" stroke-width="1">
+        <path d="M176 220 L444 220" />
+        <path d="M176 180 L444 180" />
+        <path d="M176 140 L444 140" />
+        <path d="M176 100 L444 100" />
+    </g>
+    <path d="M196 100 C 236 132, 240 186, 296 200 S 366 214, 402 226" fill="none" stroke="#d9a05b" stroke-width="2.5" stroke-linecap="round" />
+    <g fill="#e6b775">
+        <circle cx="196" cy="100" r="3.5" />
+        <circle cx="248" cy="170" r="3.5" opacity="0.6" />
+    </g>
+
+    <!-- Landing pad -->
+    <rect x="372" y="232" width="68" height="5" rx="2.5" fill="#d9a05b" />
+    <g fill="none" stroke="#8a837a" stroke-width="1.5">
+        <path d="M378 232 L370 240" />
+        <path d="M434 232 L442 240" />
+    </g>
+
+    <!-- Lander -->
+    <g transform="translate(392 202)">
+        <path d="M6 26 L2 34 L10 34 Z" fill="#d9a05b" opacity="0.75" />
+        <path d="M18 26 L22 34 L14 34 Z" fill="#d9a05b" opacity="0.75" />
+        <rect x="2" y="10" width="20" height="14" rx="3" fill="#f2eee9" />
+        <rect x="7" y="13" width="10" height="6" rx="2" fill="#1c1b1a" />
+        <path d="M2 22 L-4 30" stroke="#e6b775" stroke-width="2" stroke-linecap="round" />
+        <path d="M22 22 L28 30" stroke="#e6b775" stroke-width="2" stroke-linecap="round" />
+        <circle cx="12" cy="7" r="3" fill="#e6b775" />
+    </g>
+
+    <!-- Outcome panel -->
+    <rect x="472" y="60" width="152" height="214" rx="10" fill="#242221" stroke="#33312c" />
+    <text x="488" y="84" fill="#a8a29a" font-family="monospace" font-size="10">safe landings</text>
+    <text x="488" y="122" fill="#f2eee9" font-family="monospace" font-size="30">80%</text>
+    <path d="M488 136 L608 136" stroke="#33312c" stroke-width="1" />
+
+    <g font-family="monospace" font-size="10">
+        <circle cx="492" cy="158" r="4" fill="#9caf88" />
+        <text x="504" y="162" fill="#a8a29a">crashes</text>
+        <text x="600" y="162" fill="#9caf88" text-anchor="end">0</text>
+
+        <circle cx="492" cy="184" r="4" fill="#d9c36b" />
+        <text x="504" y="188" fill="#a8a29a">timeouts</text>
+        <text x="600" y="188" fill="#d9c36b" text-anchor="end">4</text>
+
+        <circle cx="492" cy="210" r="4" fill="#c97b6d" />
+        <text x="504" y="214" fill="#a8a29a">off-pad</text>
+        <text x="600" y="214" fill="#c97b6d" text-anchor="end">16</text>
+    </g>
+    <text x="488" y="244" fill="#6f6a63" font-family="monospace" font-size="9">100 held-out episodes</text>
+    <text x="488" y="260" fill="#6f6a63" font-family="monospace" font-size="9">single training seed</text>
+
+    <!-- Return chart -->
+    <rect x="16" y="286" width="608" height="98" rx="10" fill="#242221" stroke="#33312c" />
+    <text x="32" y="308" fill="#a8a29a" font-family="monospace" font-size="10">mean return</text>
+    <text x="608" y="308" fill="#6f6a63" font-family="monospace" font-size="9" text-anchor="end">random −182.6 → trained 252.9</text>
+
+    <path d="M32 358 L608 358" stroke="#8a837a" stroke-width="1" stroke-dasharray="4 4" />
+    <path d="M32 364 C 110 360, 152 346, 210 336 C 268 326, 300 316, 358 318 C 424 320, 476 312, 608 310"
+        fill="none" stroke="#d9a05b" stroke-width="2.5" stroke-linecap="round" />
+    <g fill="#e6b775">
+        <circle cx="32" cy="364" r="3.5" />
+        <circle cx="608" cy="310" r="4" />
+    </g>
+</svg>
